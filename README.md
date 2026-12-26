@@ -1,3 +1,9 @@
+# Chatterbox Turbo on Windows
+
+Download and extract the GitHub ZIP to a short, private path. It includes the original recording. Install Python 3.12 x64 with the Windows Python launcher. In the turbo folder run setup.bat once with internet access. It uses a separate CPU environment, checks the official weights and extracts 7.55 seconds at 01:01. Allow room for about 3 GB of weights plus Python dependencies and caches.
+
+Edit turbo/script.txt in UTF-8, one short sentence per line. Run turbo/speak.bat to generate offline. Find the timestamped MP3 and WAV in turbo/output. Close other heavy apps on 8 GB machines. Keep the recording and outputs private. The following Linux instructions are for the separate VoxCPM2 engine.
+
 # Voice Studio
 
 Local CPU voice cloning using [VoxCPM2](https://github.com/OpenBMB/VoxCPM).
