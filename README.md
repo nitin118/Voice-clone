@@ -1,3 +1,13 @@
+# Chatterbox Turbo on Ubuntu (Intel x86-64)
+
+Extract the ZIP into a private folder in your home directory. Open a terminal in the extracted folder containing `myvoice.mp3`. Install [uv](https://docs.astral.sh/uv/getting-started/installation/) if missing. No Git or system Python changes are needed.
+
+1. Run `bash turbo/setup.sh` online. This uses Python 3.12 in `turbo/.venv`, installs CPU PyTorch, downloads about 3 GB of model files, checks hashes and extracts your voice reference. Allow extra disk space for dependencies and caches.
+2. Edit `turbo/script.txt` with one short sentence per line.
+3. Run `bash turbo/speak.sh` offline. Find the MP3 and WAV in `turbo/output/`. Close other heavy applications on an 8 GB laptop and run one generation at a time.
+
+The top-level setup.sh is for VoxCPM2. For Turbo, use only the scripts under turbo/.
+
 # Chatterbox Turbo on Windows
 
 Download and extract the GitHub ZIP to a short, private path. It includes the original recording. Install Python 3.12 x64 with the Windows Python launcher. In the turbo folder run setup.bat once with internet access. It uses a separate CPU environment, checks the official weights and extracts 7.55 seconds at 01:01. Allow room for about 3 GB of weights plus Python dependencies and caches.
