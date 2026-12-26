@@ -17,10 +17,7 @@ import soundfile as sf
 import numpy as np
 ref=root/'turbo-ref.wav'
 if not ref.exists():
-    matches=list(root.parent.glob('COPY MY AMERICAN ACCENT*.mp3'))
-    if len(matches)!=1:
-        raise RuntimeError('Expected the original lesson MP3 in the repository root.')
-    with sf.SoundFile(matches[0]) as lesson:
+    with sf.SoundFile(root.parent / "myvoice.mp3") as lesson:
         lesson.seek(61*lesson.samplerate)
         frames=round(7.55*lesson.samplerate)
         clip=lesson.read(frames,always_2d=True).mean(axis=1)
